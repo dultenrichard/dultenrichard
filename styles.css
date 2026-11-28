@@ -192,3 +192,8 @@ body,.intro,.subjects,.media-feature,.experience{background:var(--paper);color:v
 @keyframes edition-drift{from{transform:translateY(12px)}to{transform:translateY(-12px)}}
 }
 }
+
+.interest-graphics{display:flex;flex-wrap:wrap;align-items:flex-start;gap:clamp(18px,3vw,40px);margin:36px 0 0;padding:0;list-style:none}
+.interest-graphics li{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;flex:1 1 90px;max-width:150px;font-size:14px}
+.interest-placeholder{display:grid;place-items:center;width:clamp(78px,8vw,112px);aspect-ratio:1;border:1px solid currentColor;border-radius:50%;font-size:10px;color:var(--muted)}
+@media(max-width:480px){.interest-graphics{gap:24px 12px}.interest-graphics li{flex:1 1 85px}}
