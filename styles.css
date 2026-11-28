@@ -221,3 +221,9 @@ body,.intro,.subjects,.media-feature,.experience{background:var(--paper);color:v
 html{scroll-padding-top:110px}
 .skip-link:focus{position:fixed;z-index:110}
 @media(max-width:760px){html{scroll-padding-top:90px}.js .site-nav.is-open{max-height:calc(100dvh - 90px);overflow-y:auto}}
+
+@media (hover:hover) and (pointer:fine){
+.site-header.nav-auto{transition:transform .38s cubic-bezier(.22,.8,.25,1),opacity .3s ease}
+.site-header.nav-auto.nav-hidden:not(:focus-within):not(:hover){transform:translateY(-105%);opacity:0;pointer-events:none}
+}
+@media(prefers-reduced-motion:reduce){.site-header.nav-auto{transition:none}}
