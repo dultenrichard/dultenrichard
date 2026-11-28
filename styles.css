@@ -174,3 +174,21 @@ body,.intro,.subjects,.media-feature,.experience{background:var(--paper);color:v
 @media(max-width:760px){.site-nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;background:transparent;padding:0;font-size:12px}.js .site-nav{display:none;position:absolute;top:100%;background:var(--paper);padding:24px;flex-direction:column}.js .site-nav.is-open{display:flex}.menu-toggle{display:none}.js .menu-toggle{display:flex}.menu-toggle span{background:var(--ink)}.hero{min-height:540px}.hero-portrait{width:85%;right:0}.hero-portrait img{height:100%}.hero-content{padding:130px 5% 55px}.hero h1{font-size:clamp(65px,22vw,130px)}.intro-grid{grid-template-columns:1fr}.press-mentions{margin-left:5%}.subject-row:nth-child(even){padding-left:8%}}
 @media(prefers-reduced-motion:no-preference){.hero-content{animation:edition-enter .8s ease-out both}.hero-portrait img{animation:edition-image 1.2s ease-out both}.edition-reveal{animation:edition-enter .65s ease-out both}@keyframes edition-enter{from{transform:translateY(18px);opacity:.25}to{transform:translateY(0);opacity:1}}@keyframes edition-image{from{opacity:.5;transform:scale(1.025)}to{opacity:1;transform:scale(1)}}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Editorial refinement: upright type and continuous transitions */
+.hero-tagline,.pull-quote p,.section-shell h2 em,.hero h1 em,.archive h1 em,.press-page h1 em,.interests h2 em,.contact h2 em{font-style:normal}
+.interests,.contact{background:var(--paper);color:var(--ink)}
+.interests-lede,.contact-bottom>p,.contact-link{color:var(--ink)}
+.interests-content,.contact-inner{max-width:none}
+.contact-primary{color:var(--ink)}
+.hero-bottom{max-width:400px}
+@media(prefers-reduced-motion:no-preference){
+.hero-portrait{overflow:hidden}
+.hero-portrait img{animation:edition-image 1.6s cubic-bezier(.2,.7,.2,1) both}
+.edition-flow{animation:edition-flow .85s cubic-bezier(.2,.7,.2,1) both}
+@keyframes edition-flow{from{opacity:.65;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@supports(animation-timeline:view()){
+.about-photo img{animation:edition-drift linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+@keyframes edition-drift{from{transform:translateY(12px)}to{transform:translateY(-12px)}}
+}
+}
