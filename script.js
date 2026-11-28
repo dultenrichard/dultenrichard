@@ -45,3 +45,5 @@
     document.querySelectorAll("main section[id]").forEach(section => observer.observe(section));
   }
 })();
+
+(()=>{const root=document.documentElement;root.classList.add('js');const header=document.querySelector('.site-header');if(header){const b=document.createElement('button');b.type='button';b.className='appearance-toggle';let mode='dark';try{mode=localStorage.getItem('appearance')==='light'?'light':'dark'}catch{}const apply=()=>{root.dataset.appearance=mode;b.textContent=mode==='light'?'Dark mode':'Light mode';b.setAttribute('aria-pressed',String(mode==='light'))};apply();b.addEventListener('click',()=>{mode=mode==='light'?'dark':'light';apply();try{localStorage.setItem('appearance',mode)}catch{}});header.append(b)}if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('edition-reveal');o.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.intro-copy,.about-photo,.section-heading,.press-mentions,.subject-row,.interests-content').forEach(e=>o.observe(e))}})();
