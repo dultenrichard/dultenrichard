@@ -215,3 +215,9 @@ body,.intro,.subjects,.media-feature,.experience{background:var(--paper);color:v
 .contact{--chapter-color:#801818;--chapter-ink:#fff5e9}
 }
 }
+
+/* Persistent navigation */
+.site-header{position:sticky;top:0;z-index:100;background:var(--paper);color:var(--ink)}
+html{scroll-padding-top:110px}
+.skip-link:focus{position:fixed;z-index:110}
+@media(max-width:760px){html{scroll-padding-top:90px}.js .site-nav.is-open{max-height:calc(100dvh - 90px);overflow-y:auto}}
