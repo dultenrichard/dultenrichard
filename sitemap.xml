@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://dultenrichard.github.io/dultenrichard/</loc>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/</loc><lastmod>2026-12-01</lastmod>
     <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/headshot.webp</image:loc></image:image>
     <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/suit.webp</image:loc></image:image>
   </url>
@@ -19,7 +19,7 @@
   </url>
   <url><loc>https://dultenrichard.github.io/dultenrichard/perspectives.html</loc>
   </url>
-  <url><loc>https://dultenrichard.github.io/dultenrichard/press.html</loc>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/press.html</loc><lastmod>2026-12-01</lastmod>
     <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/headshot.webp</image:loc></image:image>
     <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/suit.webp</image:loc></image:image>
   </url>
