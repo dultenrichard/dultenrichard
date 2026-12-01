@@ -45,7 +45,9 @@ class Page(HTMLParser):
             self.in_json = False
 
 def read_pages():
-    return {p.name: Page(p.read_text(encoding="utf-8")) for p in ROOT.glob("*.html")}
+    return {p.name: Page(p.read_text(encoding="utf-8")) for p in ROOT.glob("*.html")
+            if not (re.fullmatch(r"google[0-9a-fA-F]+\.html", p.name)
+                    and p.read_text(encoding="utf-8").strip() == f"google-site-verification: {p.name}")}
 def url(name):
     return BASE + ("" if name == "index.html" else name)
 def generate(pages):
