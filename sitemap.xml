@@ -23,4 +23,6 @@
     <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/headshot.webp</image:loc></image:image>
     <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/suit.webp</image:loc></image:image>
   </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/sponsor/</loc></url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/collection/</loc></url>
 </urlset>
