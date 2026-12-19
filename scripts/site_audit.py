@@ -62,6 +62,13 @@ def generate(pages):
         s.append("  </url>")
         for j in p.schemas:
             if j.get("@type") == "Article": articles.append((j,n))
+    # These landing pages have directory or nested canonical URLs.
+    for path in ("sponsor/", "collection/", "sponsor/mobile.html"):
+        source = ROOT / path
+        if path.endswith("/"):
+            source /= "index.html"
+        if source.is_file() and Page(source.read_text(encoding="utf-8")).canonical == url(path):
+            s.append("  <url><loc>"+escape(url(path))+"</loc></url>")
     s.append("</urlset>")
     rss = ['<?xml version="1.0" encoding="UTF-8"?>','<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>','<title>Dulten Richard — Perspectives</title>','<link>'+BASE+'perspectives.html</link>','<description>Essays on leadership, civic participation and youth opportunity.</description>','<language>en-ca</language>','<atom:link href="'+BASE+'feed.xml" rel="self" type="application/rss+xml"/>']
     for j,n in sorted(articles,key=lambda a:(a[0]["datePublished"],a[1]),reverse=True):
