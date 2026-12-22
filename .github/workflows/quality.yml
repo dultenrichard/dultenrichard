@@ -1,7 +1,7 @@
 name: Website quality and discovery
 on:
   push:
-    branches: [main, release/studio-v1]
+    branches: [main, release/studio-v1, release/image-rights-2027]
   pull_request:
   workflow_dispatch:
   schedule:
@@ -18,6 +18,8 @@ jobs:
           python3 scripts/site_audit.py --check
           python3 scripts/seo_release_check.py
           python3 scripts/ai_discovery_check.py
+          python3 scripts/image_rights_check.py
+          node --check copyright.js
           node --check site.js
           node --check year-rail.js
       - name: Check external evidence links

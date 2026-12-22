@@ -9,18 +9,26 @@
       "description": "Portrait supplied for the personal website, 2026.",
       "source": "Personal archive",
       "previous_webp_git_blob_sha": "85ecf232b8335f6cf04dca5b62fe334c4d35a838",
-      "published_webp_git_blob_sha": "c564bea758b24b9b910057fd10c599b95005e1fe",
+      "published_webp_git_blob_sha": "61f4b5c9650f2545adc8df085b104e0e50a15d19",
       "event_or_context_date": "2026",
       "width": 727,
       "height": 1000,
-      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256",
-      "rights": "Original creator and reuse permissions not independently verified",
+      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256; XMP creator, credit, rights, Web Statement of Rights, licensor URL (metadata-only edit; compressed image bytes unchanged)",
+      "rights": "Creator and copyright ownership confirmed by Dulten Richard",
       "pages": [
         "https://dultenrichard.github.io/dultenrichard/",
         "https://dultenrichard.github.io/dultenrichard/opportunities.html"
       ],
       "source_file_sha256": "496bd6f08e505edd639582a8612be92e122944224d61c15183193aeda286a5fd",
-      "publication_status": "Displayed in public portfolio; third-party reuse not licensed"
+      "publication_status": "Displayed in public portfolio; third-party reuse not licensed",
+      "previous_published_webp_git_blob_sha": "c564bea758b24b9b910057fd10c599b95005e1fe",
+      "creator": "Dulten Richard",
+      "copyright_owner": "Dulten Richard",
+      "copyright_notice": "© Dulten Richard. All rights reserved.",
+      "license": "https://dultenrichard.github.io/dultenrichard/legal.html#image-licensing",
+      "acquireLicensePage": "https://dultenrichard.github.io/dultenrichard/legal.html#image-permissions",
+      "licensor": "Dulten Richard",
+      "rights_confirmed_on": "2026-12-22"
     },
     {
       "asset": "assets/rugby.webp",
@@ -28,17 +36,25 @@
       "description": "School rugby photograph from Grade 10, supplied for the personal archive.",
       "source": "Personal archive",
       "previous_webp_git_blob_sha": "34a807c2bc1b93ae0dae54f277ea4c14eaf6089f",
-      "published_webp_git_blob_sha": "2b0b278f20d36c063539360dae4b13fd3b38bf66",
+      "published_webp_git_blob_sha": "d69acf11ee7434a9f120419ae92eeb1d8ea36e10",
       "event_or_context_date": "2023-2024",
       "width": 750,
       "height": 1000,
-      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256",
-      "rights": "Original creator and reuse permissions not independently verified",
+      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256; XMP creator, credit, rights, Web Statement of Rights, licensor URL (metadata-only edit; compressed image bytes unchanged)",
+      "rights": "Creator and copyright ownership confirmed by Dulten Richard",
       "pages": [
         "https://dultenrichard.github.io/dultenrichard/experience.html"
       ],
       "source_file_sha256": "0f66989d3cb38c738c98c3f52b91708112179c8343dd11866c0a7aab58bfa2cc",
-      "publication_status": "Displayed in public portfolio; third-party reuse not licensed"
+      "publication_status": "Displayed in public portfolio; third-party reuse not licensed",
+      "previous_published_webp_git_blob_sha": "2b0b278f20d36c063539360dae4b13fd3b38bf66",
+      "creator": "Dulten Richard",
+      "copyright_owner": "Dulten Richard",
+      "copyright_notice": "© Dulten Richard. All rights reserved.",
+      "license": "https://dultenrichard.github.io/dultenrichard/legal.html#image-licensing",
+      "acquireLicensePage": "https://dultenrichard.github.io/dultenrichard/legal.html#image-permissions",
+      "licensor": "Dulten Richard",
+      "rights_confirmed_on": "2026-12-22"
     },
     {
       "asset": "assets/sunset.webp",
@@ -62,17 +78,25 @@
       "description": "Formal portrait wearing a poppy, supplied for the personal website, 2026.",
       "source": "Personal archive",
       "previous_webp_git_blob_sha": "0132332b1ba286e484161126964ea3f765d06a4b",
-      "published_webp_git_blob_sha": "ffec2269c720ec3003608bf4d796920282294918",
+      "published_webp_git_blob_sha": "5e92c368567348acbd3210e9e72ee2c8e61fc05a",
       "event_or_context_date": "2026",
       "width": 709,
       "height": 946,
-      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256",
-      "rights": "Original creator and reuse permissions not independently verified",
+      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256; XMP creator, credit, rights, Web Statement of Rights, licensor URL (metadata-only edit; compressed image bytes unchanged)",
+      "rights": "Creator and copyright ownership confirmed by Dulten Richard",
       "pages": [
         "https://dultenrichard.github.io/dultenrichard/"
       ],
       "source_file_sha256": "ecbc9a59d939ee6b934f2db793492e18fafb09c30ed17798be23d0bc52d623bb",
-      "publication_status": "Displayed in public portfolio; third-party reuse not licensed"
+      "publication_status": "Displayed in public portfolio; third-party reuse not licensed",
+      "previous_published_webp_git_blob_sha": "ffec2269c720ec3003608bf4d796920282294918",
+      "creator": "Dulten Richard",
+      "copyright_owner": "Dulten Richard",
+      "copyright_notice": "© Dulten Richard. All rights reserved.",
+      "license": "https://dultenrichard.github.io/dultenrichard/legal.html#image-licensing",
+      "acquireLicensePage": "https://dultenrichard.github.io/dultenrichard/legal.html#image-permissions",
+      "licensor": "Dulten Richard",
+      "rights_confirmed_on": "2026-12-22"
     },
     {
       "asset": "assets/remembrance.webp",
@@ -112,19 +136,26 @@
       "description": "Campaign artwork by Mia for Bring Back Cadets.",
       "source": "Personal archive",
       "previous_webp_git_blob_sha": "10d9188589a9d6b9e663cecad26a769ca3ad70f6",
-      "published_webp_git_blob_sha": "ecbc54e341b3c6de8bf31cb2aaae671d8a978c38",
+      "published_webp_git_blob_sha": "52ac82a91d6cd4a3093c91f851c5202a7cb39fb4",
       "event_or_context_date": null,
       "width": 1000,
       "height": 1000,
-      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256; Dublin Core creator: Mia",
-      "rights": "Artwork credited to Mia; copyright ownership and reuse permissions not independently verified",
+      "embedded_metadata": "XMP Dublin Core title, description, source, relation; Photoshop Source; document identifier derived from source file SHA-256; Dublin Core creator: Mia; XMP creator, credit, rights, Web Statement of Rights, licensor URL (metadata-only edit; compressed image bytes unchanged)",
+      "rights": "Artwork by Mia; reuse licensing authorization confirmed by Dulten Richard",
       "pages": [
         "https://dultenrichard.github.io/dultenrichard/experience.html"
       ],
       "creator": "Mia",
       "creator_attribution": "Confirmed by site owner",
       "source_file_sha256": "062b1c9096603adef41df0c51b917b611b0535266b5058c4317e49eea0b98b6d",
-      "publication_status": "Displayed in public portfolio; third-party reuse not licensed"
+      "publication_status": "Displayed in public portfolio; third-party reuse not licensed",
+      "previous_published_webp_git_blob_sha": "ecbc54e341b3c6de8bf31cb2aaae671d8a978c38",
+      "copyright_owner": null,
+      "copyright_notice": null,
+      "license": "https://dultenrichard.github.io/dultenrichard/legal.html#image-licensing",
+      "acquireLicensePage": "https://dultenrichard.github.io/dultenrichard/legal.html#image-permissions",
+      "licensor": "Dulten Richard",
+      "rights_confirmed_on": "2026-12-22"
     },
     {
       "asset": "assets/ted-ed.webp",
@@ -142,5 +173,6 @@
       "source_file_sha256": "50b7797157052f4c18491546b24682bfde72ab74c191fc90cad829c7eb0d5b27",
       "publication_status": "Retained at existing URL; not displayed as an inline photograph"
     }
-  ]
+  ],
+  "rights_updated_on": "2026-12-22"
 }
