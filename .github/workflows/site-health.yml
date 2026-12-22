@@ -34,7 +34,7 @@ jobs:
           except Exception as e:
               urls = []
               report.append({'error': str(e)})
-          expected = [base]+[base+x+'.html' for x in ('2019','2021','2023','2024','2025','2026','press')]
+          expected = [base]+[base+x+'.html' for x in ('experience','projects','opportunities','perspectives','press','speaking')]+[base+'media-kit/']
           for url in expected:
               try:
                   status, html = fetch(url)
@@ -53,7 +53,7 @@ jobs:
             case "$page" in
               home) url=https://dultenrichard.github.io/dultenrichard/ ;;
               press) url=https://dultenrichard.github.io/dultenrichard/press.html ;;
-              archive) url=https://dultenrichard.github.io/dultenrichard/2026.html ;;
+              archive) url=https://dultenrichard.github.io/dultenrichard/experience.html ;;
             esac
             for device in mobile desktop; do
               extra=()

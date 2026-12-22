@@ -1,31 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://dultenrichard.github.io/dultenrichard/</loc>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/headshot.webp</image:loc></image:image>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/suit.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/accessible-institutions.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/bring-back-cadets-lessons.html</loc>
   </url>
   <url><loc>https://dultenrichard.github.io/dultenrichard/cadet-leadership.html</loc>
   </url>
-  <url><loc>https://dultenrichard.github.io/dultenrichard/editorial.html</loc>
-  </url>
   <url><loc>https://dultenrichard.github.io/dultenrichard/experience.html</loc>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/bring-back-cadets.webp</image:loc></image:image>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/cadets.webp</image:loc></image:image>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/remembrance.webp</image:loc></image:image>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/rugby.webp</image:loc></image:image>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/ted-ed.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/art.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/body-mind.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/exploration.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/music.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/nature.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/philosophy.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/politics.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/interests/rugby.html</loc>
   </url>
   <url><loc>https://dultenrichard.github.io/dultenrichard/leadership-without-title.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/media-kit/</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/nothingness.html</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/opportunities.html</loc>
   </url>
   <url><loc>https://dultenrichard.github.io/dultenrichard/perspectives.html</loc>
   </url>
   <url><loc>https://dultenrichard.github.io/dultenrichard/press.html</loc>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/headshot.webp</image:loc></image:image>
-    <image:image><image:loc>https://dultenrichard.github.io/dultenrichard/assets/suit.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/projects.html</loc>
   </url>
   <url><loc>https://dultenrichard.github.io/dultenrichard/speaking.html</loc>
   </url>
-  <url><loc>https://dultenrichard.github.io/dultenrichard/sponsor/</loc></url>
-  <url><loc>https://dultenrichard.github.io/dultenrichard/collection/</loc></url>
-  <url><loc>https://dultenrichard.github.io/dultenrichard/sponsor/mobile.html</loc></url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/sponsor/</loc>
+  </url>
+  <url><loc>https://dultenrichard.github.io/dultenrichard/sponsor/mobile.html</loc>
+  </url>
 </urlset>
